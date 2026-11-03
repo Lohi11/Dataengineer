@@ -1,0 +1,8 @@
+rule_name,rule_type,total_checked,violations_count,violation_rate,passed,description
+non_null_txn_id,Completeness,20000,0,0.0,True,TransactionID must not be null or empty string.
+unique_txn_id,Uniqueness,20000,0,0.0,True,TransactionID must be globally unique across records.
+positive_amount,Validity,20000,0,0.0,True,Transaction amount must be strictly greater than 0.
+non_negative_balance,Validity,20000,0,0.0,True,RemainingBalance must be non-negative.
+valid_customer_age,Validity,20000,0,0.0,True,CustomerAge must be between 18 and 100 years.
+non_null_financials,Completeness,20000,0,0.0,True,Financial numerical columns must not contain NaN.
+valid_status_enum,Conformance,20000,0,0.0,True,"Status must belong to domain enum {'Pending', 'Failed', 'Timeout', 'Success'}."

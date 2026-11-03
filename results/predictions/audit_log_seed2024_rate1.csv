@@ -1,0 +1,31 @@
+row_index,transaction_id,anomaly_category,field_modified,original_value,modified_value,corruption_rate,random_seed
+495,TXN07535,numerical_extreme,Amount,1746.47,54755.87,0.01,2024
+315,TXN06980,numerical_extreme,Amount,1868.45,45304.66,0.01,2024
+1846,TXN07208,numerical_extreme,Amount,1358.19,62630.18,0.01,2024
+717,TXN10677,numerical_extreme,Amount,1937.79,48485.72,0.01,2024
+1696,TXN02838,numerical_extreme,Amount,1572.17,66159.81,0.01,2024
+2726,TXN05629,numerical_extreme,Amount,573.18,18372.47,0.01,2024
+920,TXN13557,numerical_extreme,Amount,1717.49,53895.98,0.01,2024
+1371,TXN04475,numerical_extreme,Amount,572.71,27932.53,0.01,2024
+539,TXN16063,numerical_extreme,Amount,867.98,40307.22,0.01,2024
+788,TXN06691,numerical_extreme,Amount,768.61,13655.28,0.01,2024
+2953,TXN13812,negative_value,Amount,1486.89,-1486.89,0.01,2024
+2967,TXN13774,negative_value,Amount,248.6,-248.6,0.01,2024
+424,TXN14407,negative_value,RemainingBalance,4680.23,-4680.23,0.01,2024
+234,TXN01582,negative_value,RemainingBalance,3743.85,-3743.85,0.01,2024
+945,TXN03008,negative_value,Amount,990.32,-990.32,0.01,2024
+1074,TXN18796,negative_value,RemainingBalance,4183.8,-4183.8,0.01,2024
+1761,TXN06132,negative_value,Amount,703.38,-703.38,0.01,2024
+2394,TXN11092,negative_value,RemainingBalance,545.71,-545.71,0.01,2024
+637,TXN01712,negative_value,Amount,1615.39,-1615.39,0.01,2024
+274,TXN05251,negative_value,Amount,261.02,-261.02,0.01,2024
+13,TXN04866,multivariate_contradiction,Amount_and_RemainingBalance,"Amount=1737.72, Bal=7308.39","Amount=1450.94, Bal=0.05",0.01,2024
+2380,TXN17374,multivariate_contradiction,Amount_and_RemainingBalance,"Amount=949.14, Bal=2215.59","Amount=1398.84, Bal=0.05",0.01,2024
+2061,TXN12213,multivariate_contradiction,Amount_and_RemainingBalance,"Amount=227.5, Bal=3033.85","Amount=1399.59, Bal=0.05",0.01,2024
+2589,TXN07371,multivariate_contradiction,Amount_and_RemainingBalance,"Amount=1159.16, Bal=1022.3","Amount=1390.0, Bal=0.05",0.01,2024
+507,TXN05009,multivariate_contradiction,Amount_and_RemainingBalance,"Amount=207.48, Bal=5639.61","Amount=1386.44, Bal=0.05",0.01,2024
+2729,TXN12410,multivariate_contradiction,Amount_and_RemainingBalance,"Amount=1733.51, Bal=6051.62","Amount=1432.67, Bal=0.05",0.01,2024
+1461,TXN04056,multivariate_contradiction,Amount_and_RemainingBalance,"Amount=284.57, Bal=3212.68","Amount=1398.41, Bal=0.05",0.01,2024
+2008,TXN03068,multivariate_contradiction,Amount_and_RemainingBalance,"Amount=252.52, Bal=6612.68","Amount=1411.71, Bal=0.05",0.01,2024
+2983,TXN14717,multivariate_contradiction,Amount_and_RemainingBalance,"Amount=1193.1, Bal=2057.71","Amount=1379.28, Bal=0.05",0.01,2024
+2705,TXN13554,multivariate_contradiction,Amount_and_RemainingBalance,"Amount=763.98, Bal=2869.89","Amount=1423.25, Bal=0.05",0.01,2024

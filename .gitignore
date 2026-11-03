@@ -1,0 +1,25 @@
+# Virtual environment
+.venv/
+env/
+__pycache__/
+*.pyc
+
+# IDE & OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Data directories (keep raw and structure, ignore large generated artifacts)
+data/processed/*.parquet
+data/experimental/*.parquet
+results/predictions/*.parquet
+
+# Model checkpoints
+*.pt
+*.pth
+*.joblib
+*.pkl
+
+# Notebook checkpoints
+.ipynb_checkpoints/

@@ -1,0 +1,301 @@
+row_index,transaction_id,anomaly_category,field_modified,original_value,modified_value,corruption_rate,random_seed
+395,TXN00640,numerical_extreme,Amount,533.88,21096.6,0.1,101
+2761,TXN12490,numerical_extreme,Amount,1991.63,74173.55,0.1,101
+2471,TXN01954,numerical_extreme,Amount,309.35,8016.1,0.1,101
+873,TXN10153,numerical_extreme,Amount,1303.74,32331.44,0.1,101
+439,TXN08983,numerical_extreme,Amount,128.44,3688.35,0.1,101
+775,TXN02574,numerical_extreme,Amount,1117.37,28334.71,0.1,101
+84,TXN15756,numerical_extreme,Amount,1388.22,57699.14,0.1,101
+498,TXN01589,numerical_extreme,Amount,1321.73,56399.4,0.1,101
+1343,TXN11996,numerical_extreme,Amount,867.74,28064.44,0.1,101
+71,TXN03697,numerical_extreme,Amount,1115.23,25976.51,0.1,101
+2308,TXN09051,numerical_extreme,Amount,736.21,23731.97,0.1,101
+2953,TXN16037,numerical_extreme,Amount,1155.21,47913.59,0.1,101
+1512,TXN00322,numerical_extreme,Amount,792.9,27033.08,0.1,101
+1097,TXN02387,numerical_extreme,Amount,1888.69,29356.67,0.1,101
+2008,TXN14052,numerical_extreme,Amount,370.31,6690.14,0.1,101
+269,TXN04626,numerical_extreme,Amount,874.08,24873.3,0.1,101
+2955,TXN15564,numerical_extreme,Amount,942.27,41923.57,0.1,101
+2333,TXN11403,numerical_extreme,Amount,1153.69,34572.36,0.1,101
+380,TXN06038,numerical_extreme,Amount,1984.01,73059.28,0.1,101
+1722,TXN13625,numerical_extreme,Amount,358.09,12444.69,0.1,101
+292,TXN06440,numerical_extreme,Amount,1030.66,18378.3,0.1,101
+1300,TXN12272,numerical_extreme,Amount,266.68,8457.78,0.1,101
+1499,TXN12763,numerical_extreme,Amount,748.7,22541.38,0.1,101
+2984,TXN03078,numerical_extreme,Amount,639.86,19854.03,0.1,101
+1888,TXN12318,numerical_extreme,Amount,542.69,25438.76,0.1,101
+228,TXN03123,numerical_extreme,Amount,107.47,2738.02,0.1,101
+2674,TXN11537,numerical_extreme,Amount,73.92,3637.67,0.1,101
+1285,TXN13149,numerical_extreme,Amount,655.5,20661.94,0.1,101
+1905,TXN08423,numerical_extreme,Amount,674.6,21398.32,0.1,101
+1193,TXN15051,numerical_extreme,Amount,1512.5,60397.56,0.1,101
+2821,TXN13121,numerical_extreme,Amount,1430.35,45339.98,0.1,101
+1954,TXN15401,numerical_extreme,Amount,570.94,9746.5,0.1,101
+2890,TXN06909,numerical_extreme,Amount,1344.26,46613.94,0.1,101
+2702,TXN19600,numerical_extreme,Amount,287.33,5181.66,0.1,101
+603,TXN19964,numerical_extreme,Amount,1663.07,79039.79,0.1,101
+150,TXN16865,numerical_extreme,Amount,236.4,6122.03,0.1,101
+2319,TXN16434,numerical_extreme,Amount,1961.98,93548.44,0.1,101
+1065,TXN05532,numerical_extreme,Amount,1022.27,33889.17,0.1,101
+2442,TXN13455,numerical_extreme,Amount,1903.1,80588.55,0.1,101
+2104,TXN13502,numerical_extreme,Amount,1106.03,36193.93,0.1,101
+2370,TXN07921,numerical_extreme,Amount,257.3,5756.65,0.1,101
+1925,TXN18802,numerical_extreme,Amount,1774.65,88550.8,0.1,101
+2675,TXN01539,numerical_extreme,Amount,1069.09,39773.58,0.1,101
+260,TXN12364,numerical_extreme,Amount,1999.24,61517.04,0.1,101
+2805,TXN00125,numerical_extreme,Amount,1535.09,73544.11,0.1,101
+1165,TXN03670,numerical_extreme,Amount,1884.38,64965.48,0.1,101
+173,TXN05291,numerical_extreme,Amount,1234.51,36071.47,0.1,101
+2359,TXN03510,numerical_extreme,Amount,1349.02,29614.94,0.1,101
+1132,TXN09472,numerical_extreme,Amount,1872.67,49962.47,0.1,101
+1469,TXN04183,numerical_extreme,Amount,852.5,37003.41,0.1,101
+1458,TXN14697,numerical_extreme,Amount,1364.38,28179.37,0.1,101
+1929,TXN18995,numerical_extreme,Amount,1645.62,51345.01,0.1,101
+234,TXN16731,numerical_extreme,Amount,1596.36,59859.24,0.1,101
+627,TXN17293,numerical_extreme,Amount,1451.5,44336.92,0.1,101
+2550,TXN15827,numerical_extreme,Amount,1088.73,31532.85,0.1,101
+2566,TXN12725,numerical_extreme,Amount,956.69,15590.15,0.1,101
+2639,TXN13249,numerical_extreme,Amount,519.06,22605.14,0.1,101
+2199,TXN10422,numerical_extreme,Amount,708.97,12469.61,0.1,101
+631,TXN04759,numerical_extreme,Amount,167.85,5060.02,0.1,101
+225,TXN00580,numerical_extreme,Amount,1627.14,29207.93,0.1,101
+2549,TXN15452,numerical_extreme,Amount,149.95,3897.59,0.1,101
+365,TXN06299,numerical_extreme,Amount,167.9,7107.21,0.1,101
+1296,TXN17167,numerical_extreme,Amount,99.12,4695.99,0.1,101
+1078,TXN13895,numerical_extreme,Amount,978.39,16051.14,0.1,101
+1365,TXN17515,numerical_extreme,Amount,655.39,16739.37,0.1,101
+501,TXN00400,numerical_extreme,Amount,1498.81,58605.2,0.1,101
+2379,TXN14609,numerical_extreme,Amount,807.09,22610.12,0.1,101
+2970,TXN09633,numerical_extreme,Amount,1516.46,75143.38,0.1,101
+1370,TXN17176,numerical_extreme,Amount,1574.27,31444.76,0.1,101
+886,TXN17034,numerical_extreme,Amount,939.37,18623.88,0.1,101
+1409,TXN00641,numerical_extreme,Amount,542.1,21946.05,0.1,101
+632,TXN17569,numerical_extreme,Amount,789.91,31042.15,0.1,101
+1804,TXN09399,numerical_extreme,Amount,709.61,33911.43,0.1,101
+2505,TXN14908,numerical_extreme,Amount,226.98,3994.41,0.1,101
+648,TXN18513,numerical_extreme,Amount,1969.86,30688.11,0.1,101
+1023,TXN04517,numerical_extreme,Amount,116.12,2263.29,0.1,101
+706,TXN07789,numerical_extreme,Amount,1929.18,91192.79,0.1,101
+133,TXN11970,numerical_extreme,Amount,1658.06,50053.66,0.1,101
+988,TXN04196,numerical_extreme,Amount,549.95,16506.92,0.1,101
+1369,TXN09068,numerical_extreme,Amount,1498.63,36631.18,0.1,101
+117,TXN02423,numerical_extreme,Amount,93.02,2028.98,0.1,101
+2188,TXN13629,numerical_extreme,Amount,1806.3,34481.73,0.1,101
+2083,TXN13008,numerical_extreme,Amount,1312.93,54311.84,0.1,101
+1761,TXN05692,numerical_extreme,Amount,1907.17,31475.01,0.1,101
+1292,TXN16823,numerical_extreme,Amount,446.28,18272.12,0.1,101
+1754,TXN12543,numerical_extreme,Amount,867.73,28225.79,0.1,101
+217,TXN03174,numerical_extreme,Amount,1442.95,30766.43,0.1,101
+1839,TXN15717,numerical_extreme,Amount,1091.96,25134.3,0.1,101
+8,TXN01907,numerical_extreme,Amount,652.05,10774.68,0.1,101
+2877,TXN02531,numerical_extreme,Amount,1154.05,51329.07,0.1,101
+2497,TXN17523,numerical_extreme,Amount,540.44,19399.16,0.1,101
+1791,TXN14581,numerical_extreme,Amount,637.15,25954.81,0.1,101
+2620,TXN01286,numerical_extreme,Amount,1410.59,47762.07,0.1,101
+1687,TXN13422,numerical_extreme,Amount,1726.02,29514.04,0.1,101
+833,TXN01149,numerical_extreme,Amount,302.08,12044.96,0.1,101
+1415,TXN01086,numerical_extreme,Amount,1866.78,86095.34,0.1,101
+2635,TXN16238,numerical_extreme,Amount,1804.72,43766.04,0.1,101
+341,TXN07860,numerical_extreme,Amount,1709.6,48981.67,0.1,101
+991,TXN17562,numerical_extreme,Amount,596.02,29622.01,0.1,101
+2214,TXN13397,numerical_extreme,Amount,1391.47,50936.09,0.1,101
+2489,TXN18015,negative_value,Amount,549.77,-549.77,0.1,101
+257,TXN12072,negative_value,Amount,995.07,-995.07,0.1,101
+448,TXN18055,negative_value,Amount,1568.6,-1568.6,0.1,101
+2127,TXN09089,negative_value,RemainingBalance,395.0,-395.0,0.1,101
+1899,TXN02030,negative_value,RemainingBalance,993.1,-993.1,0.1,101
+2978,TXN16370,negative_value,Amount,1348.97,-1348.97,0.1,101
+326,TXN03765,negative_value,RemainingBalance,1057.24,-1057.24,0.1,101
+1854,TXN08335,negative_value,Amount,377.87,-377.87,0.1,101
+2108,TXN17959,negative_value,Amount,215.83,-215.83,0.1,101
+1812,TXN00847,negative_value,RemainingBalance,9692.16,-9692.16,0.1,101
+1586,TXN05039,negative_value,Amount,1686.39,-1686.39,0.1,101
+638,TXN04149,negative_value,RemainingBalance,1927.86,-1927.86,0.1,101
+2611,TXN00301,negative_value,Amount,1273.91,-1273.91,0.1,101
+280,TXN05731,negative_value,Amount,698.62,-698.62,0.1,101
+1688,TXN19115,negative_value,Amount,436.5,-436.5,0.1,101
+598,TXN01927,negative_value,Amount,755.28,-755.28,0.1,101
+2735,TXN04657,negative_value,RemainingBalance,1294.11,-1294.11,0.1,101
+2830,TXN06707,negative_value,RemainingBalance,9058.19,-9058.19,0.1,101
+882,TXN13418,negative_value,RemainingBalance,8750.49,-8750.49,0.1,101
+2123,TXN14122,negative_value,RemainingBalance,7855.52,-7855.52,0.1,101
+1601,TXN09947,negative_value,Amount,1391.54,-1391.54,0.1,101
+540,TXN01958,negative_value,Amount,381.25,-381.25,0.1,101
+1701,TXN16552,negative_value,RemainingBalance,509.52,-509.52,0.1,101
+2125,TXN09576,negative_value,RemainingBalance,5546.49,-5546.49,0.1,101
+1263,TXN11293,negative_value,RemainingBalance,7313.21,-7313.21,0.1,101
+200,TXN18609,negative_value,Amount,1483.91,-1483.91,0.1,101
+2502,TXN00364,negative_value,Amount,1240.04,-1240.04,0.1,101
+793,TXN13223,negative_value,RemainingBalance,1832.37,-1832.37,0.1,101
+178,TXN19660,negative_value,RemainingBalance,6371.5,-6371.5,0.1,101
+874,TXN10753,negative_value,RemainingBalance,9315.13,-9315.13,0.1,101
+67,TXN03999,negative_value,Amount,1083.28,-1083.28,0.1,101
+2752,TXN13414,negative_value,RemainingBalance,3094.46,-3094.46,0.1,101
+919,TXN11782,negative_value,Amount,601.79,-601.79,0.1,101
+1739,TXN03144,negative_value,Amount,438.88,-438.88,0.1,101
+92,TXN08312,negative_value,Amount,215.47,-215.47,0.1,101
+838,TXN00839,negative_value,Amount,1270.15,-1270.15,0.1,101
+2312,TXN02151,negative_value,RemainingBalance,4397.98,-4397.98,0.1,101
+2915,TXN00520,negative_value,Amount,1759.21,-1759.21,0.1,101
+2432,TXN08735,negative_value,Amount,1002.88,-1002.88,0.1,101
+429,TXN12306,negative_value,RemainingBalance,3622.52,-3622.52,0.1,101
+2557,TXN06152,negative_value,Amount,125.45,-125.45,0.1,101
+1017,TXN03167,negative_value,RemainingBalance,4648.94,-4648.94,0.1,101
+1086,TXN08477,negative_value,RemainingBalance,197.65,-197.65,0.1,101
+2943,TXN06253,negative_value,RemainingBalance,9323.85,-9323.85,0.1,101
+1159,TXN11452,negative_value,RemainingBalance,7277.89,-7277.89,0.1,101
+992,TXN18198,negative_value,RemainingBalance,3190.11,-3190.11,0.1,101
+110,TXN00267,negative_value,RemainingBalance,8262.53,-8262.53,0.1,101
+1766,TXN14599,negative_value,Amount,656.94,-656.94,0.1,101
+1664,TXN09375,negative_value,Amount,1239.92,-1239.92,0.1,101
+704,TXN08693,negative_value,RemainingBalance,9475.82,-9475.82,0.1,101
+2730,TXN11296,negative_value,RemainingBalance,1507.85,-1507.85,0.1,101
+2912,TXN10244,negative_value,Amount,1526.14,-1526.14,0.1,101
+688,TXN05935,negative_value,RemainingBalance,2539.01,-2539.01,0.1,101
+1228,TXN19829,negative_value,RemainingBalance,7135.67,-7135.67,0.1,101
+630,TXN07545,negative_value,RemainingBalance,4520.06,-4520.06,0.1,101
+252,TXN11170,negative_value,RemainingBalance,864.97,-864.97,0.1,101
+271,TXN06661,negative_value,RemainingBalance,8761.87,-8761.87,0.1,101
+2507,TXN02849,negative_value,RemainingBalance,6789.34,-6789.34,0.1,101
+93,TXN19027,negative_value,RemainingBalance,9642.19,-9642.19,0.1,101
+600,TXN18156,negative_value,RemainingBalance,5686.78,-5686.78,0.1,101
+302,TXN18271,negative_value,RemainingBalance,3171.98,-3171.98,0.1,101
+2910,TXN10419,negative_value,Amount,1071.33,-1071.33,0.1,101
+2006,TXN10791,negative_value,RemainingBalance,4160.07,-4160.07,0.1,101
+1567,TXN16424,negative_value,Amount,747.1,-747.1,0.1,101
+256,TXN05512,negative_value,RemainingBalance,8165.42,-8165.42,0.1,101
+1096,TXN14475,negative_value,Amount,1714.13,-1714.13,0.1,101
+819,TXN16282,negative_value,Amount,1901.27,-1901.27,0.1,101
+1250,TXN04223,negative_value,Amount,723.81,-723.81,0.1,101
+1568,TXN14363,negative_value,RemainingBalance,521.09,-521.09,0.1,101
+958,TXN14888,negative_value,RemainingBalance,504.64,-504.64,0.1,101
+364,TXN12759,negative_value,RemainingBalance,8422.91,-8422.91,0.1,101
+263,TXN14306,negative_value,RemainingBalance,2807.04,-2807.04,0.1,101
+169,TXN09186,negative_value,RemainingBalance,3355.5,-3355.5,0.1,101
+1284,TXN10787,negative_value,RemainingBalance,9101.08,-9101.08,0.1,101
+2446,TXN09825,negative_value,RemainingBalance,4131.19,-4131.19,0.1,101
+1059,TXN10161,negative_value,RemainingBalance,1688.83,-1688.83,0.1,101
+1474,TXN11653,negative_value,Amount,187.54,-187.54,0.1,101
+970,TXN11010,negative_value,Amount,1339.2,-1339.2,0.1,101
+2434,TXN16830,negative_value,RemainingBalance,3263.17,-3263.17,0.1,101
+1436,TXN13379,negative_value,Amount,1976.78,-1976.78,0.1,101
+839,TXN14805,negative_value,RemainingBalance,8755.15,-8755.15,0.1,101
+861,TXN17903,negative_value,Amount,1835.71,-1835.71,0.1,101
+310,TXN08503,negative_value,Amount,1754.49,-1754.49,0.1,101
+1352,TXN07670,negative_value,Amount,1491.19,-1491.19,0.1,101
+151,TXN15116,negative_value,Amount,745.79,-745.79,0.1,101
+1752,TXN16155,negative_value,Amount,945.62,-945.62,0.1,101
+2305,TXN11386,negative_value,Amount,210.67,-210.67,0.1,101
+2459,TXN07191,negative_value,RemainingBalance,1986.59,-1986.59,0.1,101
+1143,TXN17847,negative_value,Amount,832.38,-832.38,0.1,101
+1022,TXN07776,negative_value,Amount,867.67,-867.67,0.1,101
+2528,TXN11451,negative_value,RemainingBalance,1796.53,-1796.53,0.1,101
+2087,TXN05695,negative_value,RemainingBalance,7432.59,-7432.59,0.1,101
+2217,TXN14981,negative_value,RemainingBalance,699.6,-699.6,0.1,101
+2887,TXN05657,negative_value,Amount,1159.25,-1159.25,0.1,101
+1067,TXN13243,negative_value,RemainingBalance,2254.05,-2254.05,0.1,101
+971,TXN14474,negative_value,RemainingBalance,806.53,-806.53,0.1,101
+2786,TXN15869,negative_value,Amount,1177.38,-1177.38,0.1,101
+1106,TXN14923,negative_value,Amount,608.38,-608.38,0.1,101
+259,TXN10094,negative_value,Amount,840.26,-840.26,0.1,101
+1875,TXN08714,negative_value,RemainingBalance,3186.03,-3186.03,0.1,101
+2033,TXN10476,multivariate_contradiction,Amount_and_RemainingBalance,"Amount=1333.44, Bal=9136.94","Amount=1355.95, Bal=0.05",0.1,101
+2645,TXN04872,multivariate_contradiction,Amount_and_RemainingBalance,"Amount=1582.29, Bal=3593.49","Amount=1357.49, Bal=0.05",0.1,101
+471,TXN13291,multivariate_contradiction,Amount_and_RemainingBalance,"Amount=1645.21, Bal=7666.03","Amount=1451.15, Bal=0.05",0.1,101
+960,TXN02396,multivariate_contradiction,Amount_and_RemainingBalance,"Amount=1863.56, Bal=7332.69","Amount=1470.2, Bal=0.05",0.1,101
+1779,TXN13956,multivariate_contradiction,Amount_and_RemainingBalance,"Amount=269.12, Bal=918.09","Amount=1439.47, Bal=0.05",0.1,101
+254,TXN08118,multivariate_contradiction,Amount_and_RemainingBalance,"Amount=1807.09, Bal=1670.4","Amount=1480.65, Bal=0.05",0.1,101
+64,TXN17856,multivariate_contradiction,Amount_and_RemainingBalance,"Amount=235.73, Bal=8853.15","Amount=1424.49, Bal=0.05",0.1,101
+1678,TXN18438,multivariate_contradiction,Amount_and_RemainingBalance,"Amount=1306.39, Bal=4271.64","Amount=1444.28, Bal=0.05",0.1,101
+2564,TXN03588,multivariate_contradiction,Amount_and_RemainingBalance,"Amount=1768.07, Bal=8157.43","Amount=1412.56, Bal=0.05",0.1,101
+2945,TXN04066,multivariate_contradiction,Amount_and_RemainingBalance,"Amount=1939.79, Bal=9310.94","Amount=1464.8, Bal=0.05",0.1,101
+2403,TXN18951,multivariate_contradiction,Amount_and_RemainingBalance,"Amount=387.11, Bal=1916.33","Amount=1355.1, Bal=0.05",0.1,101
+75,TXN04605,multivariate_contradiction,Amount_and_RemainingBalance,"Amount=1249.83, Bal=6239.56","Amount=1406.77, Bal=0.05",0.1,101
+2908,TXN02112,multivariate_contradiction,Amount_and_RemainingBalance,"Amount=105.3, Bal=6354.07","Amount=1402.51, Bal=0.05",0.1,101
+2807,TXN05573,multivariate_contradiction,Amount_and_RemainingBalance,"Amount=95.95, Bal=5064.37","Amount=1365.82, Bal=0.05",0.1,101
+676,TXN04704,multivariate_contradiction,Amount_and_RemainingBalance,"Amount=615.5, Bal=3569.29","Amount=1419.31, Bal=0.05",0.1,101
+2657,TXN09830,multivariate_contradiction,Amount_and_RemainingBalance,"Amount=1622.43, Bal=3657.4","Amount=1457.98, Bal=0.05",0.1,101
+2488,TXN09262,multivariate_contradiction,Amount_and_RemainingBalance,"Amount=719.21, Bal=2430.29","Amount=1371.53, Bal=0.05",0.1,101
+858,TXN15850,multivariate_contradiction,Amount_and_RemainingBalance,"Amount=564.95, Bal=4011.66","Amount=1494.21, Bal=0.05",0.1,101
+2709,TXN15335,multivariate_contradiction,Amount_and_RemainingBalance,"Amount=1294.23, Bal=1085.16","Amount=1379.0, Bal=0.05",0.1,101
+2770,TXN10140,multivariate_contradiction,Amount_and_RemainingBalance,"Amount=1628.53, Bal=3376.57","Amount=1480.58, Bal=0.05",0.1,101
+2704,TXN00845,multivariate_contradiction,Amount_and_RemainingBalance,"Amount=1.55, Bal=8506.77","Amount=1352.8, Bal=0.05",0.1,101
+1455,TXN08232,multivariate_contradiction,Amount_and_RemainingBalance,"Amount=1766.85, Bal=8384.4","Amount=1424.0, Bal=0.05",0.1,101
+950,TXN02301,multivariate_contradiction,Amount_and_RemainingBalance,"Amount=61.62, Bal=6268.13","Amount=1358.92, Bal=0.05",0.1,101
+98,TXN15488,multivariate_contradiction,Amount_and_RemainingBalance,"Amount=1164.37, Bal=4151.37","Amount=1392.66, Bal=0.05",0.1,101
+1156,TXN16902,multivariate_contradiction,Amount_and_RemainingBalance,"Amount=1636.72, Bal=6955.91","Amount=1466.82, Bal=0.05",0.1,101
+2251,TXN15131,multivariate_contradiction,Amount_and_RemainingBalance,"Amount=1687.91, Bal=3773.54","Amount=1438.39, Bal=0.05",0.1,101
+797,TXN17985,multivariate_contradiction,Amount_and_RemainingBalance,"Amount=558.66, Bal=7203.86","Amount=1479.13, Bal=0.05",0.1,101
+2330,TXN13530,multivariate_contradiction,Amount_and_RemainingBalance,"Amount=889.97, Bal=3681.89","Amount=1420.82, Bal=0.05",0.1,101
+2216,TXN07712,multivariate_contradiction,Amount_and_RemainingBalance,"Amount=67.11, Bal=9639.8","Amount=1365.79, Bal=0.05",0.1,101
+1464,TXN09463,multivariate_contradiction,Amount_and_RemainingBalance,"Amount=1916.07, Bal=9248.74","Amount=1361.13, Bal=0.05",0.1,101
+1552,TXN09488,multivariate_contradiction,Amount_and_RemainingBalance,"Amount=1921.66, Bal=3105.4","Amount=1426.69, Bal=0.05",0.1,101
+781,TXN10671,multivariate_contradiction,Amount_and_RemainingBalance,"Amount=38.25, Bal=6569.95","Amount=1483.18, Bal=0.05",0.1,101
+532,TXN05902,multivariate_contradiction,Amount_and_RemainingBalance,"Amount=1139.31, Bal=1998.92","Amount=1492.91, Bal=0.05",0.1,101
+2603,TXN05334,multivariate_contradiction,Amount_and_RemainingBalance,"Amount=306.83, Bal=6203.95","Amount=1458.98, Bal=0.05",0.1,101
+908,TXN18054,multivariate_contradiction,Amount_and_RemainingBalance,"Amount=836.1, Bal=7995.09","Amount=1360.13, Bal=0.05",0.1,101
+2844,TXN07908,multivariate_contradiction,Amount_and_RemainingBalance,"Amount=1610.48, Bal=769.41","Amount=1375.3, Bal=0.05",0.1,101
+187,TXN04649,multivariate_contradiction,Amount_and_RemainingBalance,"Amount=985.85, Bal=5199.13","Amount=1441.76, Bal=0.05",0.1,101
+2738,TXN17811,multivariate_contradiction,Amount_and_RemainingBalance,"Amount=1288.35, Bal=3659.05","Amount=1435.32, Bal=0.05",0.1,101
+1845,TXN19527,multivariate_contradiction,Amount_and_RemainingBalance,"Amount=1255.83, Bal=3725.03","Amount=1482.02, Bal=0.05",0.1,101
+1114,TXN04337,multivariate_contradiction,Amount_and_RemainingBalance,"Amount=423.83, Bal=7938.83","Amount=1419.93, Bal=0.05",0.1,101
+1704,TXN15736,multivariate_contradiction,Amount_and_RemainingBalance,"Amount=720.72, Bal=2449.23","Amount=1390.08, Bal=0.05",0.1,101
+1837,TXN00870,multivariate_contradiction,Amount_and_RemainingBalance,"Amount=322.84, Bal=1460.24","Amount=1367.4, Bal=0.05",0.1,101
+1574,TXN16974,multivariate_contradiction,Amount_and_RemainingBalance,"Amount=1671.55, Bal=765.01","Amount=1459.04, Bal=0.05",0.1,101
+650,TXN13987,multivariate_contradiction,Amount_and_RemainingBalance,"Amount=56.36, Bal=3326.01","Amount=1481.47, Bal=0.05",0.1,101
+1785,TXN05895,multivariate_contradiction,Amount_and_RemainingBalance,"Amount=1830.07, Bal=6712.26","Amount=1455.64, Bal=0.05",0.1,101
+1302,TXN17563,multivariate_contradiction,Amount_and_RemainingBalance,"Amount=1314.93, Bal=3064.41","Amount=1373.38, Bal=0.05",0.1,101
+2192,TXN04883,multivariate_contradiction,Amount_and_RemainingBalance,"Amount=1037.64, Bal=5628.19","Amount=1439.49, Bal=0.05",0.1,101
+1178,TXN10938,multivariate_contradiction,Amount_and_RemainingBalance,"Amount=63.45, Bal=4812.3","Amount=1480.39, Bal=0.05",0.1,101
+1368,TXN16628,multivariate_contradiction,Amount_and_RemainingBalance,"Amount=659.61, Bal=5831.14","Amount=1419.33, Bal=0.05",0.1,101
+535,TXN01590,multivariate_contradiction,Amount_and_RemainingBalance,"Amount=1789.5, Bal=5802.27","Amount=1355.67, Bal=0.05",0.1,101
+2267,TXN05660,multivariate_contradiction,Amount_and_RemainingBalance,"Amount=267.52, Bal=6714.91","Amount=1389.37, Bal=0.05",0.1,101
+2055,TXN07304,multivariate_contradiction,Amount_and_RemainingBalance,"Amount=1195.22, Bal=5805.49","Amount=1445.45, Bal=0.05",0.1,101
+707,TXN00382,multivariate_contradiction,Amount_and_RemainingBalance,"Amount=1588.24, Bal=8106.72","Amount=1368.23, Bal=0.05",0.1,101
+610,TXN00293,multivariate_contradiction,Amount_and_RemainingBalance,"Amount=1890.22, Bal=8466.24","Amount=1400.74, Bal=0.05",0.1,101
+2832,TXN00005,multivariate_contradiction,Amount_and_RemainingBalance,"Amount=743.32, Bal=1136.84","Amount=1492.11, Bal=0.05",0.1,101
+2503,TXN03586,multivariate_contradiction,Amount_and_RemainingBalance,"Amount=24.2, Bal=8156.4","Amount=1368.9, Bal=0.05",0.1,101
+795,TXN02763,multivariate_contradiction,Amount_and_RemainingBalance,"Amount=1406.81, Bal=6977.57","Amount=1413.28, Bal=0.05",0.1,101
+2426,TXN16569,multivariate_contradiction,Amount_and_RemainingBalance,"Amount=1460.29, Bal=2714.41","Amount=1444.09, Bal=0.05",0.1,101
+1427,TXN06335,multivariate_contradiction,Amount_and_RemainingBalance,"Amount=1664.28, Bal=6722.29","Amount=1380.78, Bal=0.05",0.1,101
+1928,TXN08621,multivariate_contradiction,Amount_and_RemainingBalance,"Amount=1702.18, Bal=5720.93","Amount=1467.39, Bal=0.05",0.1,101
+2696,TXN18867,multivariate_contradiction,Amount_and_RemainingBalance,"Amount=881.42, Bal=1609.78","Amount=1374.98, Bal=0.05",0.1,101
+1984,TXN15520,multivariate_contradiction,Amount_and_RemainingBalance,"Amount=451.65, Bal=5305.62","Amount=1436.76, Bal=0.05",0.1,101
+2758,TXN17530,multivariate_contradiction,Amount_and_RemainingBalance,"Amount=657.47, Bal=6124.66","Amount=1355.44, Bal=0.05",0.1,101
+1071,TXN07734,multivariate_contradiction,Amount_and_RemainingBalance,"Amount=508.27, Bal=8198.02","Amount=1494.95, Bal=0.05",0.1,101
+1098,TXN19948,multivariate_contradiction,Amount_and_RemainingBalance,"Amount=1782.49, Bal=9470.94","Amount=1426.43, Bal=0.05",0.1,101
+1882,TXN14073,multivariate_contradiction,Amount_and_RemainingBalance,"Amount=1422.31, Bal=4762.92","Amount=1384.64, Bal=0.05",0.1,101
+927,TXN17696,multivariate_contradiction,Amount_and_RemainingBalance,"Amount=1947.74, Bal=564.88","Amount=1369.61, Bal=0.05",0.1,101
+1134,TXN18334,multivariate_contradiction,Amount_and_RemainingBalance,"Amount=725.95, Bal=315.97","Amount=1355.89, Bal=0.05",0.1,101
+186,TXN13354,multivariate_contradiction,Amount_and_RemainingBalance,"Amount=1827.59, Bal=9162.4","Amount=1388.69, Bal=0.05",0.1,101
+1102,TXN07089,multivariate_contradiction,Amount_and_RemainingBalance,"Amount=155.69, Bal=2816.66","Amount=1472.14, Bal=0.05",0.1,101
+1797,TXN03550,multivariate_contradiction,Amount_and_RemainingBalance,"Amount=1005.98, Bal=9576.69","Amount=1386.02, Bal=0.05",0.1,101
+925,TXN14970,multivariate_contradiction,Amount_and_RemainingBalance,"Amount=746.08, Bal=4951.13","Amount=1486.23, Bal=0.05",0.1,101
+1841,TXN13851,multivariate_contradiction,Amount_and_RemainingBalance,"Amount=1439.15, Bal=5855.37","Amount=1493.89, Bal=0.05",0.1,101
+2644,TXN08091,multivariate_contradiction,Amount_and_RemainingBalance,"Amount=1367.26, Bal=4331.42","Amount=1433.25, Bal=0.05",0.1,101
+1768,TXN10142,multivariate_contradiction,Amount_and_RemainingBalance,"Amount=876.56, Bal=9870.41","Amount=1366.93, Bal=0.05",0.1,101
+248,TXN16549,multivariate_contradiction,Amount_and_RemainingBalance,"Amount=1354.21, Bal=820.89","Amount=1399.38, Bal=0.05",0.1,101
+1610,TXN04568,multivariate_contradiction,Amount_and_RemainingBalance,"Amount=1659.15, Bal=4411.39","Amount=1452.07, Bal=0.05",0.1,101
+336,TXN14576,multivariate_contradiction,Amount_and_RemainingBalance,"Amount=1614.57, Bal=3705.84","Amount=1404.11, Bal=0.05",0.1,101
+1289,TXN16632,multivariate_contradiction,Amount_and_RemainingBalance,"Amount=201.13, Bal=501.83","Amount=1444.29, Bal=0.05",0.1,101
+163,TXN01700,multivariate_contradiction,Amount_and_RemainingBalance,"Amount=969.95, Bal=1825.13","Amount=1450.1, Bal=0.05",0.1,101
+1921,TXN18938,multivariate_contradiction,Amount_and_RemainingBalance,"Amount=1070.26, Bal=7930.65","Amount=1374.55, Bal=0.05",0.1,101
+1341,TXN13221,multivariate_contradiction,Amount_and_RemainingBalance,"Amount=1893.22, Bal=9380.38","Amount=1392.66, Bal=0.05",0.1,101
+875,TXN04060,multivariate_contradiction,Amount_and_RemainingBalance,"Amount=1999.42, Bal=8528.3","Amount=1445.16, Bal=0.05",0.1,101
+900,TXN05721,multivariate_contradiction,Amount_and_RemainingBalance,"Amount=244.86, Bal=83.46","Amount=1424.1, Bal=0.05",0.1,101
+2074,TXN06084,multivariate_contradiction,Amount_and_RemainingBalance,"Amount=344.85, Bal=3845.95","Amount=1423.36, Bal=0.05",0.1,101
+636,TXN10700,multivariate_contradiction,Amount_and_RemainingBalance,"Amount=1013.2, Bal=8927.63","Amount=1367.5, Bal=0.05",0.1,101
+1591,TXN10045,multivariate_contradiction,Amount_and_RemainingBalance,"Amount=1915.22, Bal=343.82","Amount=1480.97, Bal=0.05",0.1,101
+275,TXN12320,multivariate_contradiction,Amount_and_RemainingBalance,"Amount=17.73, Bal=6833.43","Amount=1354.23, Bal=0.05",0.1,101
+2703,TXN11332,multivariate_contradiction,Amount_and_RemainingBalance,"Amount=1811.74, Bal=5034.83","Amount=1458.92, Bal=0.05",0.1,101
+2174,TXN12982,multivariate_contradiction,Amount_and_RemainingBalance,"Amount=877.56, Bal=7722.94","Amount=1392.31, Bal=0.05",0.1,101
+1175,TXN09400,multivariate_contradiction,Amount_and_RemainingBalance,"Amount=1092.01, Bal=6743.81","Amount=1461.68, Bal=0.05",0.1,101
+487,TXN18933,multivariate_contradiction,Amount_and_RemainingBalance,"Amount=1977.43, Bal=6514.83","Amount=1395.43, Bal=0.05",0.1,101
+1391,TXN19850,multivariate_contradiction,Amount_and_RemainingBalance,"Amount=7.83, Bal=1113.98","Amount=1466.61, Bal=0.05",0.1,101
+1127,TXN04556,multivariate_contradiction,Amount_and_RemainingBalance,"Amount=1161.42, Bal=5227.5","Amount=1439.76, Bal=0.05",0.1,101
+1254,TXN18451,multivariate_contradiction,Amount_and_RemainingBalance,"Amount=330.39, Bal=6346.6","Amount=1489.58, Bal=0.05",0.1,101
+1735,TXN04430,multivariate_contradiction,Amount_and_RemainingBalance,"Amount=1915.76, Bal=8337.37","Amount=1453.73, Bal=0.05",0.1,101
+690,TXN09598,multivariate_contradiction,Amount_and_RemainingBalance,"Amount=343.23, Bal=3616.93","Amount=1480.1, Bal=0.05",0.1,101
+680,TXN17150,multivariate_contradiction,Amount_and_RemainingBalance,"Amount=191.58, Bal=1299.51","Amount=1401.09, Bal=0.05",0.1,101
+2093,TXN01984,multivariate_contradiction,Amount_and_RemainingBalance,"Amount=360.83, Bal=4421.23","Amount=1451.8, Bal=0.05",0.1,101
+2919,TXN00883,multivariate_contradiction,Amount_and_RemainingBalance,"Amount=169.53, Bal=7798.41","Amount=1449.62, Bal=0.05",0.1,101

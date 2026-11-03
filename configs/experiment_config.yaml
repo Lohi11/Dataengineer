@@ -1,0 +1,70 @@
+experiment:
+  title: "Comparative Analysis of Machine Learning-Based Anomaly Detection Techniques for Data Quality Monitoring in Data Pipelines"
+  random_seeds: [42, 101, 2024, 777, 999]
+  train_ratio: 0.70
+  val_ratio: 0.15
+  test_ratio: 0.15
+
+data:
+  raw_path: "data/raw/upi_transactions.xlsx"
+  processed_parquet: "data/processed/upi_transactions_ingested.parquet"
+  clean_baseline_parquet: "data/processed/upi_transactions_clean_baseline.parquet"
+  numerical_features:
+    - "Amount"
+    - "RemainingBalance"
+    - "CustomerAge"
+  categorical_features:
+    - "BankNameSent"
+    - "BankNameReceived"
+    - "City"
+    - "Gender"
+    - "TransactionType"
+    - "Status"
+    - "DeviceType"
+    - "PaymentMethod"
+    - "MerchantName"
+    - "Purpose"
+    - "PaymentMode"
+    - "Currency"
+  identifier_features:
+    - "TransactionID"
+    - "CustomerAccountNumber"
+    - "MerchantAccountNumber"
+  temporal_features:
+    - "Timestamp"
+    - "TransactionDate"
+    - "TransactionTime"
+
+anomaly_injection:
+  corruption_levels: [0.01, 0.05, 0.10]
+  categories:
+    - name: "numerical_extreme"
+      description: "Unusually large transaction amounts (e.g. 10x-50x standard scale)"
+      proportion: 0.34
+    - name: "negative_value"
+      description: "Implausible negative amounts or balances violating UPI rules"
+      proportion: 0.33
+    - name: "multivariate_contradiction"
+      description: "Violations between transaction purpose, merchant, and amount scale"
+      proportion: 0.33
+
+models:
+  isolation_forest:
+    n_estimators: 150
+    max_samples: "auto"
+    contamination: 0.05
+    n_jobs: -1
+
+  lof:
+    n_neighbors: 25
+    novelty: true
+    contamination: 0.05
+    n_jobs: -1
+
+  autoencoder:
+    latent_dim: 16
+    hidden_dims: [64, 32]
+    learning_rate: 0.001
+    batch_size: 128
+    epochs: 20
+    threshold_percentile: 95.0

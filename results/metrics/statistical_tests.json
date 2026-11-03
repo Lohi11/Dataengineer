@@ -1,0 +1,29 @@
+{
+  "metric_tested": "f1",
+  "n_matched_conditions": 15,
+  "pairwise_wilcoxon": {
+    "Autoencoder_vs_Isolation Forest": {
+      "statistic": 0.0,
+      "p_value": 6.103515625e-05,
+      "significant_at_05": true,
+      "mean_diff": 0.34392448318873087
+    },
+    "Autoencoder_vs_Local Outlier Factor": {
+      "statistic": 0.0,
+      "p_value": 6.103515625e-05,
+      "significant_at_05": true,
+      "mean_diff": -0.035428195771456124
+    },
+    "Isolation Forest_vs_Local Outlier Factor": {
+      "statistic": 0.0,
+      "p_value": 6.103515625e-05,
+      "significant_at_05": true,
+      "mean_diff": -0.3793526789601869
+    }
+  },
+  "friedman": {
+    "statistic": 30.0,
+    "p_value": 3.0590232050182594e-07,
+    "significant_at_05": true
+  }
+}
