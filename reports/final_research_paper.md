@@ -228,14 +228,22 @@ The comprehensive benchmark results across all 45 evaluations are summarized in 
 
 To establish whether performance differentials are statistically significant across the 15 matched conditions (5 seeds $\times$ 3 contamination rates):
 
-1. **Friedman Non-Parametric Test**:
-   $$\chi^2(2) = 30.0, \quad p = 3.06 \times 10^{-7} \quad (p < 0.001)$$
-   The Friedman test rejects the null hypothesis of equal model performance across all conditions with extreme statistical significance.
+### 13.1 Friedman Non-Parametric ANOVA
+$$\chi^2(2) = 30.0, \quad p = 3.06 \times 10^{-7} \quad (p < 0.001)$$
+The Friedman test omnibus statistic soundly rejects the null hypothesis of equal rank performance across all conditions ($p < 0.001$).
 
-2. **Post-Hoc Pairwise Wilcoxon Signed-Rank Tests**:
-   - **LOF vs. Isolation Forest**: $W = 0.0, p = 6.10 \times 10^{-5}$ ($\Delta_{\text{mean}} = +0.379$). LOF is significantly superior.
-   - **Autoencoder vs. Isolation Forest**: $W = 0.0, p = 6.10 \times 10^{-5}$ ($\Delta_{\text{mean}} = +0.344$). Autoencoder is significantly superior.
-   - **LOF vs. Autoencoder**: $W = 0.0, p = 6.10 \times 10^{-5}$ ($\Delta_{\text{mean}} = +0.035$). LOF demonstrates a consistent, statistically significant advantage over the Autoencoder in $F_1$-score and PR-AUC.
+### 13.2 Post-Hoc Pairwise Wilcoxon Signed-Rank Tests with Multiple-Comparison Corrections
+To control the Family-Wise Error Rate (FWER) across $m = 3$ pairwise comparisons ($\alpha = 0.05$):
+- **Bonferroni Critical Threshold**: $\alpha_{\text{Bonf}} = \frac{0.05}{3} \approx 0.01667$. Adjusted $p$-value: $p_{\text{adj}} = \min(1.0, m \cdot p)$.
+- **Holm-Bonferroni Step-Down Procedure**: Thresholds $\frac{\alpha}{m - k + 1}$ for rank $k \in \{1, 2, 3\}$.
+
+| Comparison | $W$-Statistic | Raw $p$-value | Bonferroni $p_{\text{adj}}$ | Holm Threshold | Mean $\Delta F_1$ | Statistical Verdict |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: |
+| **LOF vs. Isolation Forest** | $0.0$ | $6.10 \times 10^{-5}$ | $1.83 \times 10^{-4}$ | $0.01667$ | $+0.3794$ | **Significant ($p_{\text{adj}} < 0.001$)** |
+| **Autoencoder vs. Isolation Forest** | $0.0$ | $6.10 \times 10^{-5}$ | $1.83 \times 10^{-4}$ | $0.02500$ | $+0.3439$ | **Significant ($p_{\text{adj}} < 0.001$)** |
+| **LOF vs. Autoencoder** | $0.0$ | $6.10 \times 10^{-5}$ | $1.83 \times 10^{-4}$ | $0.05000$ | $+0.0354$ | **Significant ($p_{\text{adj}} < 0.001$)** |
+
+Every pairwise comparison remains statistically significant beyond the $p < 0.001$ threshold even after conservative Bonferroni family-wise error adjustments.
 
 ---
 
@@ -243,11 +251,22 @@ To establish whether performance differentials are statistically significant acr
 
 ### 14.1 Addressing the Research Questions
 
-* **RQ1 (Detection Efficacy)**: Local Outlier Factor demonstrated the highest anomaly detection efficacy ($F_1 = 0.647$, $\text{PR-AUC} = 0.773$), followed by the PyTorch Autoencoder ($F_1 = 0.603$, $\text{PR-AUC} = 0.685$). Isolation Forest performed poorly ($F_1 = 0.127$, recall $\approx 10\%$).
+* **RQ1 (Detection Efficacy)**: Local Outlier Factor demonstrated the highest anomaly detection efficacy ($F_1 = 0.647$, $\text{PR-AUC} = 0.773$), followed by the PyTorch Autoencoder ($F_1 = 0.603$, $\text{PR-AUC} = 0.685$). Isolation Forest performed poorly on the full feature space ($F_1 = 0.127$, recall $\approx 10\%$).
 * **RQ2 (Anomaly Categories and Contamination)**: Model performance varied drastically by anomaly category. Both LOF and Autoencoders achieved near-perfect recall on Type A numerical extremes ($>95\%$) and strong recall on Type B negative violations ($78\%–94\%$). However, Type C multivariate contradictions completely confounded all models ($\le 16.4\%$ recall). Furthermore, as contamination increased from $1\%$ to $10\%$, $F_1$-scores scaled from $\approx 0.20$ to $\approx 0.65$ due to class rebalancing, while recall remained steady at $\approx 68\%$ for LOF and $\approx 61\%$ for Autoencoder.
 * **RQ3 (Operational Trade-off)**: Local Outlier Factor provides the best balance of detection power and lightweight training ($1.03\text{ s}$). However, the PyTorch Autoencoder provides the fastest inference latency ($0.044\text{ s}$ per 3,000 records, or $68,000\text{ records/s}$), making it the superior candidate for ultra-high-throughput streaming scoring where inference throughput is paramount.
 
-### 14.2 Algorithmic Mechanisms and Failure Analysis
+### 14.2 Algorithmic Mechanisms and Empirical Isolation Forest Ablation
+To determine the root cause of Isolation Forest's poor performance ($F_1 = 0.093$ at $5\%$ contamination), we executed an independent feature-space ablation study comparing:
+1. **Full Representation (45 features)**: 3 continuous + 2 cyclical temporal + 40 one-hot binary columns.
+2. **Numerical-Only Representation (3 features)**: `Amount`, `RemainingBalance`, `CustomerAge`.
+
+#### Empirical Ablation Results:
+* **ROC-AUC**: Rose from **$0.6344$** (full space) to **$0.9032$** (numerical-only).
+* **PR-AUC**: Rose from **$0.0733$** to **$0.2464$** (a $3.36\times$ increase).
+* **Overall Recall**: Rose from **$9.33\%$** to **$32.67\%$** (a $3.5\times$ increase).
+* **Recall on Numerical Extremes**: Rose from **$6.0\%$** to **$42.0\%$** (a $7.0\times$ increase).
+
+This empirical ablation confirms the exact mathematical failure mechanism: In standard scikit-learn Isolation Forest, partition dimensions are chosen *uniformly at random*. Because $40$ out of $45$ features ($88.9\%$) are sparse one-hot dummy variables, the probability of selecting continuous numerical features on any tree split is less than $7\%$. Consequently, isolation trees expend their partition depth slicing discrete $\{0, 1\}$ levels rather than isolating numerical outliers. By contrast, LOF (via distance metrics) and Autoencoders (via dense latent representations) integrate all feature dimensions simultaneously and avoid dimension-sampling dilution. Practitioners deploying Isolation Forest in production data pipelines must therefore either pre-filter categorical columns or utilize Extended Isolation Forest (EIF) with oblique hyperplanes.
 - **Why Isolation Forest Failed**: Standard Isolation Forest selects cut-points uniformly at random along individual features. In our 45-dimensional space (which includes 40 sparse binary one-hot features), the probability of randomly choosing the specific numerical features (`Amount` or `RemainingBalance`) is less than $10\%$. Most tree splits partition sparse categorical columns, resulting in random path lengths that fail to isolate numerical outliers. This confirms theoretical predictions by Bouman et al. (2024).
 - **The Intractability of Multivariate Contradictions**: In Type C corruptions, values remain strictly within legitimate marginal bounds (e.g., Amount $\in [1350, 1495]$). Because the synthetic dataset's features were generated largely independently, the joint density distribution $\mathcal{P}(\text{Amount}, \text{Purpose})$ is relatively flat. Without explicit relational graphs or business constraint checks, unsupervised models cannot infer that a high amount is contradictory for a specific transaction type.
 
@@ -344,3 +363,4 @@ This research conducted a rigorous comparative evaluation of machine learning-ba
   doi={10.14778/3229863.3229867}
 }
 ```
+
